@@ -66,3 +66,91 @@ body{background:linear-gradient(155deg,#d9edf9,#f7fbfd 58%) fixed;font-variant-n
 .load-row.selected{background:#e2f2f6}
 @media(max-width:600px){.load-row{grid-template-columns:1fr 85px}.load-row .track{display:none}}
 @media print{.effects .occupancy,.effects .bar{gap:4px}.effects .people{gap:1px}.effects .person{width:5px;height:11px}}
+
+/* Оформление презентации FMJC */
+@media screen{
+ body{background:white;--muted:#415f71;--border:#c4dbe6;--teal:#126f7a;--shadow:none}
+ .topbar{background:white;border:0;padding-block:9px}
+ .context{background:#edf4f8;border:0;padding-block:5px}
+ .hero{position:relative;isolation:isolate;align-items:center;margin-bottom:16px}
+ .hero::after{content:"";position:absolute;inset:-12px 28% -16px auto;width:124px;z-index:-1;transform:skewX(-17deg);background:linear-gradient(90deg,#c1dfe9 6%,transparent 6% 9%,#b5c7d3 9% 25%,transparent 25% 30%,#bfe4e6 30% 51%,transparent 51% 56%,#daedf3 56% 74%,transparent 74% 78%,#c9e6ef 78% 84%,transparent 84%)}
+ .hero .eyebrow{display:none}
+ .hero h1{font:600 clamp(35px,3.8vw,60px)/1.04 "Blacker Sans Display",Georgia,serif;color:#191c20;letter-spacing:-.045em}
+ .hero p{margin-top:5px;font-size:13px}
+ .hero .row{background:#fff;border-radius:10px}
+ .panel{background:#deedf3;border:0;box-shadow:none;border-radius:16px}
+ .map-layout,.design-layout,.cards{background:#ebf1f5;padding:11px;gap:12px;border-radius:22px}
+ .map-layout{grid-template-columns:minmax(0,1.42fr) minmax(410px,1fr)}
+ .map-layout>section,.design-layout>section{background:#a9cddd}
+ .panel.soft{background:#d9ebf2}
+ .panel h2,.effects h2{color:#106571;font:600 23px/1.15 "Cormorant Garamond",Georgia,serif;letter-spacing:-.025em}
+ .map-layout,.design-layout,.cards{counter-reset:chapter}
+ :is(.map-layout,.design-layout,.cards)>.panel{counter-increment:chapter}
+ :is(.map-layout,.design-layout,.cards)>.panel h2:first-of-type::before{content:counter(chapter,decimal-leading-zero);display:inline-block;font:600 18px/1 Georgia,serif;padding:5px 8px;color:white;background:#123f57;border-radius:7px;vertical-align:2px;margin-right:10px}
+ .soft h2{margin:7px 0}
+ .map-area,.plan,.work .plan{background:#f8fbfd;border:1px dashed #7494a7}
+ .metric,.soft .metric,.soft .metric:last-child{background:#f5fafc;border:0}
+ .soft .metric:last-child{background:#c1e1e7}
+ .soft .metric:last-child *{color:#104962}
+ .metric strong{color:#126575}
+ .metric span,.metric em,.legend{font-size:12px;color:#294a60}
+ .rule{background:#bad5e1;margin:10px 0}
+ .soft .seg{display:grid;grid-template-columns:repeat(4,1fr)}
+ .soft .seg button{padding-inline:3px}
+ .seg button{border:0;background:#f4f9fc}
+ .panel-head{flex-wrap:wrap}
+ .map-layout>section>.note{font:italic 14px Georgia,serif;margin-top:8px;color:#1b4058}
+ .map-layout .legend{margin-top:8px}
+ .map-layout .district-map{height:clamp(305px,46vh,550px)}
+ .shade-summary{display:flex;align-items:center;gap:24px;padding:10px 24px;margin:6px 11px 22px;background:linear-gradient(105deg,#163d5b,#106d79);color:white;border-radius:15px}
+ .shade-summary strong{font:500 42px/1 Georgia,serif;white-space:nowrap}
+ .shade-summary small{color:white;font-size:.55em}
+ .shade-summary b{font-size:19px}
+ .shade-summary em{display:block;font:italic 17px Georgia,serif;margin-top:3px}
+ .shade-summary>span{margin-left:auto;border-radius:50%;background:#143f59;color:white;border:3px solid white;padding:14px;font:italic 23px Georgia,serif;transform:translate(31px,9px)}
+ .panel table{background:#f8fbfd}
+ .track,.shadebar{background:#f8fbfd}
+ .design-sidebar .metric strong{font-size:18px}
+ .design-sidebar .field{min-width:0}
+ .hero .ghost{background:#edf5f9}
+ body.present .map-layout .district-map{height:62vh}
+}
+@media screen and (min-width:851px) and (max-height:820px){
+ main{padding-top:12px}.hero h1{font-size:39px}.hero{margin-bottom:10px}
+ .hero::after{bottom:-10px}
+ .map-layout .panel{padding:12px 16px}
+ .map-layout .metrics{margin:8px 0}
+ .map-layout .metric{padding:6px 10px}
+ .map-layout .district-map{height:42vh}
+ .soft .rule{margin:6px 0}
+ .shade-summary{padding-block:6px}
+ .shade-summary>span{padding:11px}
+}
+@media screen and (max-width:1180px){
+ .hero::after{display:none}.map-layout{grid-template-columns:minmax(0,1fr) minmax(340px,.8fr)}
+ .soft .seg{grid-template-columns:1fr 1fr}
+}
+@media screen and (max-width:850px){
+ .map-layout,.design-layout,.cards,.two{grid-template-columns:minmax(0,1fr)}
+ .map-layout,.design-layout,.cards{padding:6px;gap:7px}
+ .panel{padding:12px}.hero{align-items:flex-start}
+ .hero .row{flex-wrap:wrap;gap:5px}.hero button,.actions button{font-size:12px;padding:6px 8px}
+ .actions{margin:0;flex-wrap:wrap}
+ .topbar{gap:7px;padding:9px 12px}
+ .topbar nav button{font-size:12px;padding-inline:7px}
+ .shade-summary{gap:10px;padding:12px;margin:6px 0;flex-wrap:wrap}
+ .shade-summary strong{font-size:30px}.shade-summary b{font-size:16px}.shade-summary em{font-size:14px}
+ .shade-summary>span{display:none}.map-tools{top:3px;right:3px;flex-direction:row}.map-area{padding-top:42px}
+ .map-layout .district-map{height:80vw;min-height:0}
+ .metric strong{font-size:19px}
+ .section:has(>table){overflow:auto}
+}
+@media print{.shade-summary{display:none}}
+@media screen and (min-width:1200px) and (max-height:800px){
+ .map-layout .soft>.row:first-child{float:right}
+ .soft h2{margin-top:0}
+ .map-layout .metric{padding-block:5px}
+ .map-layout .soft>.note{clear:both}
+ .shade-summary>span{transform:translate(28px,4px)}
+ .map-layout .soft .rule{margin-block:4px}
+}
