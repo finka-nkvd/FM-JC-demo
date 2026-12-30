@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тень по бюджету — ГОРОД-07</title><link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="topbar"><a class="brand" href="#" data-view="map"><span class="brand-mark">◒</span><span>Тень по бюджету<small>FMJC · ГОРОД-07</small></span></a>
+<nav id="nav" aria-label="Разделы"><button data-view="map">Карта</button><button data-view="design">Проектирование</button><button data-view="compare">Сравнение</button><button data-view="cost">Смета и уход</button><button data-view="report">Отчёт</button></nav>
+<div class="actions"><button class="ghost" data-action="method">Методика</button><button class="ghost" data-action="import">Открыть файл</button><button class="primary" data-action="save">Сохранить</button><button class="ghost dots" data-action="reset" title="Вернуть демо">↺</button></div></header>
+<div id="context" class="context"></div>
+<main id="main"></main>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<dialog id="modal"><div id="modal-content"></div><form method="dialog"><button class="primary">Закрыть</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script><script src="calc.js"></script><script src="app.js"></script>
+</body></html>
